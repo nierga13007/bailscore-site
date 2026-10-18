@@ -9,7 +9,7 @@
 
   var KB = [
     { id: 'createur', k: ['qui a cree', 'qui a fonde', 'qui a invente', 'qui a developpe', 'qui est derriere', 'qui etes vous', 'qui es tu', 'createur', 'fondateur', 'fonde', 'cree', 'derriere', 'editeur', 'cedric', 'garnier', 'histoire', 'equipe', 'qui est'],
-      a: 'BailScore a été créé par Cédric Garnier, et il est édité par CHRONOWEB SRL. Cédric a passé treize ans dans l\'hôtellerie, dirigé une agence immobilière, et il est aujourd\'hui investisseur immobilier. L\'idée est née d\'un bail commercial de neuf ans, très défavorable au preneur, qu\'il a renoncé à signer.',
+      a: 'BailScore a été créé par Cédric Garnier, et il est édité par CHRONOWEB SRL. Cédric a passé treize ans dans l\'hôtellerie, dirigé une agence immobilière pendant une dizaine d\'années, et il est aujourd\'hui investisseur immobilier. L\'idée est née d\'un bail commercial de neuf ans, très défavorable au preneur, qu\'il a renoncé à signer.',
       link: ['Lire son histoire', '/a-propos.html'],
       next: ['Comment ça marche ?', 'Quel prix ?'] },
     { id: 'quoi', k: ['c est quoi', 'qu est ce que bailscore', 'qu est ce que c est', 'fait quoi', 'a quoi sert', 'presentation'],
