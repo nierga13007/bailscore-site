@@ -318,6 +318,58 @@
 /* Police des titres : Bricolage Grotesque (texte courant en Inter) */
 :root{--display:'Bricolage Grotesque','Inter',system-ui,sans-serif}
 h1,h2,h3,h4,.logo,.footer-logo,.price-amount,.tarif-prix,.big,.band p{font-family:var(--display)}
+
+/* ---------- Palette élargie ---------- */
+:root{
+  --forest:#1F5C4D; --forest-deep:#143D34;
+  --ochre:#E2A62B; --sand:#F6ECD3;
+  --navy:#17233A; --navy-card:#1F2E4A; --navy-line:#34476B;
+  --sky:#DCE8F2;
+}
+.hero{background:linear-gradient(180deg,#FBE9DB 0%,var(--paper) 100%);}
+.eyebrow,.hero-by a{color:var(--terracotta);}
+.stamp{border-top:6px solid var(--ochre);}
+
+#pour-qui .card{border-top:6px solid var(--terracotta);}
+#pour-qui .card-bailleur{border-top-color:var(--forest);}
+#pour-qui .card-bailleur h3,#pour-qui .card-bailleur .who strong,#pour-qui .card-bailleur .who a{color:var(--forest) !important;}
+#pour-qui .card-bailleur li::before{color:var(--forest);}
+#pour-qui .card-preneur h3{color:var(--terracotta);}
+
+#comment{background:var(--forest-deep);}
+#comment .step-num{background:var(--ochre); color:var(--ink);}
+#comment .step p{color:#C5D6CF;}
+#comment .section-sub{color:#C5D6CF;}
+
+.review-sec{background:var(--sand); border-top:none;}
+.review-sec .review{background:var(--white); border-radius:0 16px 16px 0; padding:24px 28px; box-shadow:0 14px 34px -26px rgba(19,17,15,0.3);}
+.review-sec .review:nth-of-type(1){border-left-color:var(--terracotta);}
+.review-sec .review:nth-of-type(2){border-left-color:var(--forest);}
+.review-sec .review:nth-of-type(3){border-left-color:var(--ochre);}
+.review-sec .review:nth-of-type(4){border-left-color:var(--navy);}
+
+.pricing{background:var(--navy);}
+.pricing .section-sub,.pricing .price-note{color:#B7C1D6;}
+.tarif{background:var(--navy-card); border-color:var(--navy-line);}
+.tarif li{color:#C4CDE0;}
+.tarif-sub{color:#E4E9F3;}
+.tarif-prix small{color:#9AA7C2;}
+.tarif li::before{color:var(--ochre);}
+.tarif-cta{color:var(--ochre);}
+.tarif:hover{border-color:var(--ochre);}
+.tarif.base{background:var(--paper); border-color:var(--terracotta);}
+.tarif.base li::before{color:var(--terracotta);}
+.tarif.base .tarif-cta{color:var(--terracotta);}
+.tarif.base li{color:#3A362F;}
+.tarif.base .tarif-prix small{color:var(--grey);}
+.tarif.base .tarif-sub{color:var(--ink);}
+
+.final{background:var(--terracotta); color:#fff;}
+.final h2{color:#fff;}
+.final .btn-primary{background:var(--ink); color:#fff;}
+.final .btn-primary:hover{box-shadow:0 10px 24px rgba(0,0,0,0.3);}
+.final .hero-note{color:#fff;}
+.final .hero-note a{color:#fff !important; text-decoration:underline;}
 </style> 
 <script type="application/ld+json">
 {
@@ -417,7 +469,7 @@ h1,h2,h3,h4,.logo,.footer-logo,.price-amount,.tarif-prix,.big,.band p{font-famil
       <p class="section-sub">Que vous soyez preneur ou bailleur, BailScore lit votre bail commercial et vous dit l'essentiel.</p>
       <div class="cards">
 
-        <div class="card">
+        <div class="card card-preneur">
           <h3>Preneur</h3>
           <p>Vous exploitez ou allez exploiter votre activit&eacute; dans un local commercial lou&eacute;. L'analyse vous montre ce que le bail met &agrave; votre charge et ce qu'il vous emp&ecirc;che de faire, avant ou apr&egrave;s la signature.</p>
           <ul>
@@ -429,7 +481,7 @@ h1,h2,h3,h4,.logo,.footer-logo,.price-amount,.tarif-prix,.big,.band p{font-famil
           <p class="who"><strong>&Agrave; qui &ccedil;a s'adresse&nbsp;:</strong> commer&ccedil;ants, restaurateurs, repreneurs de fonds de commerce, franchis&eacute;s, porteurs de projet.</p>
         </div>
 
-        <div class="card">
+        <div class="card card-bailleur">
           <h3>Bailleur</h3>
           <p>Vous &ecirc;tes propri&eacute;taire d'un local commercial. L'analyse rep&egrave;re les clauses fragiles, celles qui risquent d'&ecirc;tre &eacute;cart&eacute;es en cas de litige, et les obligations &agrave; respecter.</p>
           <ul>
@@ -470,112 +522,6 @@ h1,h2,h3,h4,.logo,.footer-logo,.price-amount,.tarif-prix,.big,.band p{font-famil
   </section>
 
 
-  <section id="axes">
-    <div class="wrap">
-      <h2 class="section-title">Six axes, article par article</h2>
-      <p class="section-sub">Chaque axe est not&eacute; et rattach&eacute; aux textes qui s'appliquent.</p>
-      <div class="axes">
-
-        <div class="axis">
-          <h3>Destination</h3>
-          <p>Ce que le bail vous autorise &agrave; exercer, et la proc&eacute;dure pour en sortir si votre activit&eacute; &eacute;volue.</p>
-          <span class="ref">L145-47 &agrave; L145-55</span>
-        </div>
-
-        <div class="axis">
-          <h3>Travaux</h3>
-          <p>La fronti&egrave;re entre entretien et grosses r&eacute;parations, et ce qui ne peut plus vous &ecirc;tre transf&eacute;r&eacute;.</p>
-          <span class="ref">Art. 606 C. civ. &middot; R145-35</span>
-        </div>
-
-        <div class="axis">
-          <h3>Charges</h3>
-          <p>L'inventaire pr&eacute;cis et limitatif, la taxe fonci&egrave;re, et les postes non imputables au locataire.</p>
-          <span class="ref">L145-40-2 &middot; R145-35 &agrave; R145-37</span>
-        </div>
-
-        <div class="axis">
-          <h3>Indexation</h3>
-          <p>L'indice retenu, la p&eacute;riode de r&eacute;f&eacute;rence, et les clauses d'&eacute;chelle mobile irr&eacute;guli&egrave;res.</p>
-          <span class="ref">L145-38 &middot; L145-39</span>
-        </div>
-
-        <div class="axis">
-          <h3>Cession</h3>
-          <p>Ce que le bailleur peut vraiment refuser, et la dur&eacute;e de votre garantie apr&egrave;s la vente.</p>
-          <span class="ref">L145-16 &agrave; L145-16-2</span>
-        </div>
-
-        <div class="axis">
-          <h3>S&eacute;curit&eacute;</h3>
-          <p>Dur&eacute;e, cong&eacute; triennal, renouvellement, et les clauses qui fragilisent votre position.</p>
-          <span class="ref">L145-4 &middot; L145-8 &agrave; L145-17</span>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="rapport" style="padding-top:0;">
-    <div class="wrap">
-      <h2 class="section-title">&Agrave; quoi ressemble un rapport</h2>
-      <p class="section-sub">Un m&ecirc;me bail r&eacute;el, lu c&ocirc;t&eacute; preneur puis c&ocirc;t&eacute; bailleur.</p>
-      <div class="tabs" role="tablist">
-        <button class="tab on" role="tab" id="tab-preneur" aria-selected="true" data-v="preneur">Preneur</button>
-        <button class="tab" role="tab" id="tab-bailleur" aria-selected="false" data-v="bailleur">Bailleur</button>
-      </div>
-
-      <div class="extrait" id="v-preneur">
-        <div class="extrait-head"><span>Rapport d'analyse de bail commercial</span><span>Point de vue&nbsp;: preneur</span></div>
-        <div class="ex-row">
-          <div class="ex-axe">Destination<br><span class="val high">4/10</span></div>
-          <p>Destination large en principe, mais l'autorisation de l'activit&eacute; principale du preneur est r&eacute;vocable sur simple demande du bailleur, sans indemnit&eacute;. Cette r&eacute;vocabilit&eacute; unilat&eacute;rale cr&eacute;e une ins&eacute;curit&eacute; importante pour l'exploitation et pour la valeur du fonds.</p>
-        </div>
-        <div class="ex-row">
-          <div class="ex-axe">Cession<br><span class="val low">7/10</span></div>
-          <p>Cession libre &agrave; l'acqu&eacute;reur du fonds, avec simple signification au bailleur (L145-16). Pas de clause de solidarit&eacute; du c&eacute;dant, ce qui est favorable. Globalement conforme et protecteur.</p>
-        </div>
-        <div class="ex-row">
-          <div class="ex-axe">S&eacute;curit&eacute;<br><span class="val mid">6/10</span></div>
-          <p>Facult&eacute; de r&eacute;siliation triennale du preneur pr&eacute;serv&eacute;e, avec pr&eacute;avis de six mois par acte extrajudiciaire (L145-4, d'ordre public).</p>
-        </div>
-        <p class="ex-reco"><strong>Recommandation critique&nbsp;:</strong> s&eacute;curiser l'autorisation d'activit&eacute; en la rendant irr&eacute;vocable, ou obtenir un engagement &eacute;crit du bailleur de ne pas la r&eacute;voquer pendant la dur&eacute;e du bail.</p>
-        <p class="extrait-source">Extrait d'un rapport r&eacute;el, anonymis&eacute;&nbsp;: nom, adresse, montants et activit&eacute; ont &eacute;t&eacute; retir&eacute;s.</p>
-      </div>
-
-      <div class="extrait" id="v-bailleur" hidden>
-        <div class="extrait-head"><span>Rapport d'analyse de bail commercial</span><span>Point de vue&nbsp;: bailleur</span></div>
-        <div class="ex-row">
-          <div class="ex-axe">Indexation<br><span class="val low">8/10</span></div>
-          <p>R&eacute;vision annuelle &agrave; la date anniversaire sur l'ILC, avec une base de r&eacute;f&eacute;rence clairement indiqu&eacute;e et une clause de substitution d'indice si l'ILC venait &agrave; dispara&icirc;tre. R&eacute;daction solide et protectrice pour le bailleur.</p>
-        </div>
-        <div class="ex-row">
-          <div class="ex-axe">Cession<br><span class="val high">4/10</span></div>
-          <p>Cession libre &agrave; l'acqu&eacute;reur du fonds, avec simple signification au bailleur (L145-16), ce qui est conforme. Mais aucune garantie solidaire du c&eacute;dant n'est pr&eacute;vue, alors que la loi permet de l'imposer pendant trois ans maximum (L145-16-2). Le bailleur perd une s&eacute;curit&eacute; importante si le repreneur d&eacute;faille.</p>
-        </div>
-        <div class="ex-row">
-          <div class="ex-axe">S&eacute;curit&eacute;<br><span class="val low">7/10</span></div>
-          <p>Clause r&eacute;solutoire de plein droit apr&egrave;s mise en demeure d'un mois, conforme aux standards. En revanche, le d&eacute;p&ocirc;t de garantie est faible (environ un mois de loyer) et il n'y a ni caution personnelle ni garantie &agrave; premi&egrave;re demande.</p>
-        </div>
-        <p class="ex-reco"><strong>Recommandation&nbsp;:</strong> ajouter une clause de garantie solidaire du c&eacute;dant pendant trois ans, porter le d&eacute;p&ocirc;t de garantie &agrave; deux ou trois mois de loyer et pr&eacute;voir une caution du dirigeant ou une garantie bancaire.</p>
-        <p class="extrait-source">Extrait d'un rapport r&eacute;el, anonymis&eacute;&nbsp;: nom, adresse, montants et activit&eacute; ont &eacute;t&eacute; retir&eacute;s.</p>
-      </div>
-
-      <p class="extrait-note">Le rapport complet contient le score global, les six axes, les alertes, les points positifs et les recommandations de n&eacute;gociation, en PDF.</p>
-    </div>
-  </section>
-
-  <section class="about-sec" id="qui">
-    <div class="wrap">
-      <div class="about-box">
-        <h2>Qui est derri&egrave;re BailScore&nbsp;?</h2>
-        <p>Je m'appelle C&eacute;dric Garnier. J'ai pass&eacute; treize ans dans l'h&ocirc;tellerie, dirig&eacute; une agence immobili&egrave;re pendant une dizaine d'ann&eacute;es, et je suis aujourd'hui investisseur immobilier.</p>
-        <p>J'ai cr&eacute;&eacute; BailScore apr&egrave;s avoir renonc&eacute; &agrave; signer un bail commercial de neuf ans fortement d&eacute;favorable au preneur. Je voulais que cette premi&egrave;re lecture soit accessible &agrave; tous, avec les bons rep&egrave;res.</p>
-        <p><a href="a-propos.html">Lire mon histoire &rarr;</a></p>
-      </div>
-    </div>
-  </section>
-
   <section class="review-sec" id="avis">
     <div class="wrap">
       <h2 class="section-title">Ils nous font confiance</h2>
@@ -605,33 +551,6 @@ h1,h2,h3,h4,.logo,.footer-logo,.price-amount,.tarif-prix,.big,.band p{font-famil
         </blockquote>
         <figcaption>Terence C., commer&ccedil;ant &middot; 24 octobre 2026</figcaption>
       </figure>
-    </div>
-  </section>
-
-  <section id="notaire">
-    <div class="wrap split">
-      <div>
-        <h2>BailScore ne remplace ni votre avocat, ni votre notaire.</h2>
-        <p>Le notaire et l'avocat valident la forme juridique de l'acte. C'est leur m&eacute;tier, et rien ne le remplace.</p>
-        <p>BailScore fait une autre lecture, &eacute;conomique celle-l&agrave;&nbsp;: ce que les clauses vont vous co&ucirc;ter sur neuf ans, ce qu'elles vous interdisent, et o&ugrave; se situe votre marge de n&eacute;gociation avant la signature.</p>
-        <p>Les deux lectures ne se recoupent pas. Elles s'additionnent.</p>
-      </div>
-      <div class="quote">
-        <p><strong>Ce que BailScore ne fait pas&nbsp;:</strong> pas de mise en demeure, pas de courrier pr&ecirc;t &agrave; envoyer, pas de r&eacute;&eacute;criture de votre bail, pas de probabilit&eacute; de gagner un proc&egrave;s.</p>
-        <p>Un diagnostic mal utilis&eacute; se retourne contre celui qui l'a envoy&eacute;. L'outil s'arr&ecirc;te l&agrave; o&ugrave; commence le conseil juridique, et vous renvoie vers un professionnel quand c'est le moment.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="privacy" id="confidentialite">
-    <div class="wrap">
-      <div class="privacy-box">
-        <h2>Votre bail n'est pas conserv&eacute;</h2>
-        <p class="headline">Le document est trait&eacute; le temps de produire l'analyse, puis il dispara&icirc;t. Aucune copie, aucune base, aucun archivage.</p>
-        <p>Pas de cr&eacute;ation de compte, pas de mot de passe, aucun cookie de tra&ccedil;age ni de publicit&eacute;.</p>
-        <p>Vous pouvez caviarder les noms, l'adresse exacte ou l'enseigne avant de d&eacute;poser le fichier&nbsp;: l'analyse porte sur la r&eacute;daction des clauses, pas sur l'identit&eacute; des parties.</p>
-        <p>Le d&eacute;tail figure dans notre <a href="confidentialite.html" style="color:var(--terracotta); font-weight:600;">politique de confidentialit&eacute;</a>.</p>
-      </div>
     </div>
   </section>
 
@@ -718,19 +637,6 @@ h1,h2,h3,h4,.logo,.footer-logo,.price-amount,.tarif-prix,.big,.band p{font-famil
     <div class="footer-copy">&copy; 2026 CHRONOWEB SRL &mdash; Tous droits r&eacute;serv&eacute;s</div>
   </div>
 </footer>
-
-<script>
-(function(){
-  var tabs=document.querySelectorAll('.tab');
-  function show(v){
-    tabs.forEach(function(t){var on=t.dataset.v===v; t.classList.toggle('on',on); t.setAttribute('aria-selected',on);});
-    document.getElementById('v-preneur').hidden=(v!=='preneur');
-    document.getElementById('v-bailleur').hidden=(v!=='bailleur');
-  }
-  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.v);});});
-  if(/[?&]vue=bailleur/.test(location.search)) show('bailleur');
-})();
-</script>
 
 <script src="/assistant.js" defer></script>
 </body>
