@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720"><defs>
+<linearGradient id="eesStroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A94D6"/><stop offset="1" stop-color="#5DB3EA"/></linearGradient>
+<linearGradient id="eesGreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7AD98C"/><stop offset="1" stop-color="#4FA35B"/></linearGradient>
+</defs><path d="M300 20 L555 118 Q575 126 575 147 V360 C575 520 460 632 300 702 C140 632 25 520 25 360 V147 Q25 126 45 118 Z" fill="url(#eesStroke)"/>
+<path d="M300 54 L545 148 V360 C545 503 442 604 300 668 C158 604 55 503 55 360 V148 Z" fill="#1F2A3C"/>
+<rect x="209" y="327" width="43" height="110" rx="9" fill="#64BCF5"/>
+<rect x="278" y="264" width="44" height="173" rx="9" fill="#3D82C4"/>
+<rect x="366" y="191" width="43" height="246" rx="9" fill="url(#eesGreen)"/>
+<path d="M161 301 L267 216 L400 124" fill="none" stroke="#72D98A" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M437 98 L390 106 L415 142 Z" fill="#72D98A"/></svg>
